@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Normas da Corregedoria (Questões 51-100)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .question-container {
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            background-color: #ffffff;
+            transition: box-shadow 0.3s ease;
+        }
+        .question-container:hover {
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .option {
+            display: flex;
+            align-items: center;
+            padding: 0.75rem 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.5rem;
+            margin-top: 0.75rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+        .option:hover {
+            background-color: #f1f5f9;
+        }
+        .option.selected {
+            background-color: #e0f2fe;
+            border-color: #38bdf8;
+        }
+        .option.correct {
+            background-color: #dcfce7;
+            border-color: #4ade80;
+        }
+        .option.incorrect {
+            background-color: #fee2e2;
+            border-color: #f87171;
+        }
+        .option-letter {
+            font-weight: 600;
+            margin-right: 0.75rem;
+            color: #475569;
+        }
+        .answer-details {
+            display: none;
+            margin-top: 1rem;
+            padding: 1rem;
+            background-color: #f8fafc;
+            border-radius: 0.5rem;
+            border: 1px solid #e2e8f0;
+        }
+        .answer-details.visible {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <div class="container mx-auto p-4 sm:p-6 md:p-8">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-slate-900">Quiz: Normas da Corregedoria TJ-SP</h1>
+            <p class="text-slate-600 mt-2">Questões 51 a 100</p>
+        </header>
+
+        <main id="quiz-container">
+            <!-- As questões serão inseridas aqui via JavaScript -->
+        </main>
+
+        <footer class="text-center mt-8">
+            <button id="check-answers-btn" class="bg-sky-600 text-white font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-sky-700 transition-colors duration-300">
+                Verificar Respostas
+            </button>
+        </footer>
+    </div>
+
+    <script>
+        const quizData = [
+            // Questão 51
+            {
+                question: "51. O Escrivão Judicial da 1ª Vara Cível, Sr. Carlos, está organizando os livros da unidade. Ele sabe que alguns são obrigatórios para todos os ofícios de justiça em geral. Qual das alternativas abaixo contém apenas livros obrigatórios para os ofícios de justiça em geral, conforme o Art. 63 das Normas?",
+                options: [
+                    "Visitas e Correições; Cargas de Mandados; e Registro de Sentença.",
+                    "Visitas e Correições; Protocolo de Autos e Papéis em Geral; e Registro de Feitos Administrativos.",
+                    "Protocolo de Autos e Papéis em Geral; Livro Ponto; e Controle de Remessa de Feitos aos Tribunais.",
+                    "Registro de Feitos Administrativos; Registro de Sentença; e Livro de Cargas de Mandados.",
+                    "Visitas e Correições; Livro de Registro Geral de Feitos (com índice); e Livro Ponto.",
+                    "Protocolo de Autos e Papéis em Geral; Cargas de Autos; e Registro de Decisões Terminativas em Feitos Administrativos."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 63 das NSCGJ.",
+                    transcription: "Art. 63. OS OFÍCIOS DE JUSTIÇA EM GERAL POSSUIRÃO OS SEGUINTES LIVROS: I- Visitas e Correições; II - Protocolo de Autos e Papéis em Geral; [...] IV - Registro de Feitos Administrativos [...];",
+                    page: "56"
+                }
+            },
+            // Questão 52
+            {
+                question: "52. A 3ª Vara Criminal da Comarca de Bauru não é atendida pela Seção Administrativa de Distribuição de Mandados. Além disso, a unidade ainda possui servidores não cadastrados no sistema de ponto biométrico. Quais livros específicos, dentre os listados no Art. 64, este ofício de justiça deverá manter?",
+                options: [
+                    "Apenas o Livro de Cargas de Mandados.",
+                    "Apenas o Livro Ponto ou controle por relógio mecânico.",
+                    "Livro de Cargas de Mandados e Livro Ponto (ou relógio mecânico).",
+                    "Livro de Registro de Sentença e Livro de Registro Geral de Feitos.",
+                    "A unidade está dispensada de manter qualquer um desses livros específicos.",
+                    "Controle de remessa de feitos aos Tribunais e Livro de Cargas de Mandados."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 64, I e III, das NSCGJ.",
+                    transcription: "OS OFÍCIOS DE JUSTIÇA MANTERÃO TAMBÉM: I - Livro de Cargas de Mandados, SALVO SE as respectivas varas forem atendidas pelas Seções Administrativa de Distribuição de Mandados; [...] III- Controle do horário de entrada e saída por intermédio do livro ponto ou do relógio mecânico, CASO EXISTAM servidores não cadastrados no sistema de ponto biométrico;",
+                    page: "57"
+                }
+            },
+             // Questão 53
+            {
+                question: "53. O Escrivão Judicial, Sr. Joaquim, precisa abrir um novo livro de folhas soltas. Ele sabe que há um procedimento formal a ser seguido. Quem é o responsável por abrir, numerar, autenticar e encerrar os livros em geral, e qual a regra sobre a substituição de folhas?",
+                options: [
+                    "O Juiz Corregedor Permanente é o responsável por todos os atos, sendo permitida a substituição de folhas danificadas.",
+                    "O Escrivão Judicial é o responsável por todos os atos, que devem ser feitos na mesma oportunidade, sendo vedada a substituição de folhas.",
+                    "O Escrivão abre e encerra o livro, mas a numeração e autenticação das folhas é feita pelo Juiz Corregedor Permanente, sendo vedada a substituição.",
+                    "O servidor mais antigo da unidade abre o livro, o Escrivão encerra, e o Juiz autentica, sendo permitida a substituição de folhas mediante certidão.",
+                    "A abertura e o encerramento são feitos pelo Escrivão, mas a autenticação pode ser delegada a qualquer escrevente, sendo a substituição de folhas permitida.",
+                    "Todos os atos são de responsabilidade do Escrivão, mas a substituição de folhas é permitida desde que autorizada pelo Juiz Corregedor Permanente."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 66 das NSCGJ.",
+                    transcription: "Art. 66. OS LIVROS EM GERAL, INCLUSIVE de FOLHAS SOLTAS, serão abertos, numerados, autenticados e encerrados pelo ESCRIVÃO JUDICIAL, sempre na mesma oportunidade, [...] VEDADA a substituição de folhas.",
+                    page: "59"
+                }
+            },
+            // Questão 54
+            {
+                question: "54. Com a implementação do Livro Eletrônico de Visitas e Correições, o livro físico da unidade foi encerrado. O Escrivão, Sr. Fernando, digitalizou todo o conteúdo do livro físico e o inseriu no expediente administrativo digital. Qual o procedimento correto a ser adotado com o suporte físico do livro após a digitalização?",
+                options: [
+                    "Deve ser imediatamente inutilizado de forma segura.",
+                    "Deve ser encaminhado ao Arquivo Geral da comarca para conservação permanente.",
+                    "Deve permanecer na Unidade Judicial pelo prazo de 2 anos, podendo ser inutilizado após esse período, observadas as diretrizes de descarte seguro.",
+                    "Deve ser mantido na unidade por 5 anos e, após, ser encaminhado ao Museu do Tribunal de Justiça.",
+                    "Deve ser arquivado em classificador próprio na unidade, sem prazo para inutilização.",
+                    "Deve permanecer na unidade por 1 ano e, após, ser inutilizado mediante autorização da Corregedoria Geral da Justiça."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 67, § 3º, das NSCGJ.",
+                    transcription: "§ 3º APÓS a digitalização e inserção do conteúdo dos livros físicos de visitas e correições no expediente administrativo digital, o suporte físico permanecerá na Unidade Judicial ou Administrativa pelo prazo de 2 ANOS, PODENDO SER INUTILIZADO, DESDE QUE observadas as diretrizes relacionadas ao descarte seguro dos materiais.",
+                    page: "61"
+                }
+            },
+            // Questão 55
+            {
+                question: "55. O sistema informatizado da comarca ficou indisponível por um dia inteiro. Durante esse período, o advogado Dr. Ricardo precisou retirar um processo em carga. Como essa carga deve ser registrada, e qual o procedimento a ser adotado quando o sistema for restabelecido?",
+                options: [
+                    "A carga não pode ser concedida até o sistema ser restabelecido.",
+                    "A carga será registrada em um classificador próprio para relatórios de cargas eletrônicas, e o registro no sistema é dispensado.",
+                    "A carga será registrada no Livro Protocolo de Autos e Papéis em Geral. Restabelecido o sistema, será feito o registro da carga no sistema para controle, anotando-se no livro.",
+                    "A carga será registrada no Livro de Cargas de Autos, e o registro no sistema será feito na próxima conclusão ao juiz.",
+                    "A carga será registrada em uma folha avulsa, que será juntada aos autos quando de sua devolução.",
+                    "A carga será registrada no Livro de Visitas e Correições, e o registro no sistema será feito pelo Juiz Corregedor Permanente."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 69, § 3º, das NSCGJ.",
+                    transcription: "§ 3º Em caso de indisponibilidade do sistema informatizado as cargas serão registradas no LIVRO PROTOCOLO DE AUTOS E PAPÉIS EM GERAL (artigo 63, inciso II). Restabelecido o sistema, será feito o registro da carga no sistema para controle, anotando-se no livro.",
+                    page: "64"
+                }
+            },
+            // Questão 56
+            {
+                question: "56. O Escrivão Judicial, Sr. Mário, está organizando os livros da serventia para descarte. Ele encontrou um Livro de Carga de Mandados cujo último registro foi feito há 2 anos e 3 meses. Ele considera que o livro não tem mais utilidade para conservação. Qual o procedimento correto para a inutilização deste livro?",
+                options: [
+                    "Ele pode inutilizá-lo imediatamente, por já ter decorrido o prazo de 2 anos, bastando certificar o ato.",
+                    "Ele precisa da autorização do Corregedor Geral da Justiça, que será arquivada em classificador próprio.",
+                    "O livro não pode ser inutilizado, devendo ser conservado permanentemente no ofício de justiça.",
+                    "Após revisado e decorrido 2 anos do último registro, e reputado sem utilidade pelo escrivão, o livro poderá ser inutilizado mediante prévia autorização do Juiz Corregedor Permanente.",
+                    "O prazo para inutilização é de 5 anos, portanto o livro deve ser conservado por mais tempo.",
+                    "A inutilização só é permitida para livros com mais de 10 anos do último registro, mediante publicação de edital."
+                ],
+                answer: {
+                    letter: "D",
+                    article: "Art. 74, § 2º, das NSCGJ.",
+                    transcription: "§ 2º Após revisados e decorridos 2 ANOS do ÚLTIMO registro efetuado, os livros de cargas de autos e mandados, DESDE QUE reputados sem utilidade para conservação em arquivo PELO ESCRIVÃO JUDICIAL, poderão ser inutilizados, mediante PRÉVIA autorização do Juiz Corregedor Permanente. [...]",
+                    page: "70"
+                }
+            },
+            // Questão 57
+            {
+                question: "57. Uma sentença foi proferida e os autos baixaram em cartório no dia 10 de abril. O ofício de justiça precisa realizar o registro dessa sentença no livro próprio. Qual o prazo máximo para que esse registro seja efetuado e a partir de quando ele é contado?",
+                options: [
+                    "10 dias, a contar da data da prolação da sentença.",
+                    "5 dias, a contar da baixa dos autos em cartório pelo juiz.",
+                    "2 dias, a contar da publicação da sentença no Diário da Justiça Eletrônico.",
+                    "15 dias, a contar do trânsito em julgado da sentença.",
+                    "Não há prazo definido, devendo ser feito antes do arquivamento do processo.",
+                    "48 horas, a contar da assinatura da sentença pelo juiz."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 72, § 1º, das NSCGJ.",
+                    transcription: "§ 1º O registro previsto neste artigo far-se-á em ATÉ 5 DIAS APÓS a baixa dos autos em cartório pelo juiz.",
+                    page: "67"
+                }
+            },
+            // Questão 58
+            {
+                question: "58. O juiz proferiu uma sentença em um processo que tramita em um ofício de justiça que utiliza o sistema informatizado oficial com assinatura por certificação digital. O escrevente responsável, ciente da regra do Art. 72, ficou em dúvida sobre a necessidade de registrar a sentença no livro físico. Qual é a regra aplicável a essa situação?",
+                options: [
+                    "O registro no livro físico é sempre obrigatório para garantir a segurança do ato.",
+                    "As sentenças cadastradas no sistema com assinatura digital ficam dispensadas do registro, da elaboração de livro próprio e da certidão de registro nos autos.",
+                    "A dispensa do livro físico é permitida, mas a certidão de registro nos autos ainda é obrigatória.",
+                    "Apenas sentenças de mérito precisam ser registradas no livro físico; as terminativas são dispensadas.",
+                    "A dispensa do registro só ocorre se houver autorização expressa do Juiz Corregedor Permanente em cada caso.",
+                    "O registro no sistema substitui o livro, mas o escrivão deve imprimir uma via da sentença e arquivá-la em classificador próprio."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 72, § 6º, das NSCGJ.",
+                    transcription: "§ 6º As sentenças cadastradas no sistema informatizado oficial COM assinatura digital FICAM DISPENSADAS da funcionalidade do registro, bem como da elaboração de livro próprio e da certidão prevista no § 5º deste artigo.",
+                    page: "68"
+                }
+            },
+            // Questão 59
+            {
+                question: "59. O Escrivão Judicial, Sr. Roberto, está organizando os classificadores do ofício de justiça. Ele precisa saber quais são obrigatórios. Qual das seguintes alternativas apresenta um classificador que NÃO é obrigatório nos ofícios de justiça, conforme o Art. 75 das Normas?",
+                options: [
+                    "Para atos normativos e decisões da Corregedoria Permanente.",
+                    "Para cópias de ofícios expedidos.",
+                    "Para mensagens eletrônicas enviadas ou recebidas que não forem juntadas a autos de processo.",
+                    "Para GRD - guias de recolhimento de diligências do oficial de justiça.",
+                    "Para relatórios de cargas eletrônicas.",
+                    "Para autorizações e certidões de inutilização de livros e classificadores obrigatórios."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 75, VI (revogado), das NSCGJ.",
+                    transcription: "VI - Para mensagens eletrônicas enviadas ou recebidas que não forem juntadas a autos de processe (Revogado pelo Provimento CG 16/2017);",
+                    page: "71"
+                }
+            },
+            // Questão 60
+            {
+                question: "60. O classificador de cópias de ofícios expedidos de um ofício de justiça deve ser organizado de uma forma específica. Como as cópias devem ser arquivadas e qual o critério para a numeração dos ofícios registrados?",
+                options: [
+                    "Em ordem alfabética de destinatário, com numeração sequencial permanente.",
+                    "Em ordem cronológica, com numeração sequencial e renovável anualmente.",
+                    "Por assunto, com numeração reiniciada a cada mês.",
+                    "Em ordem numérica do processo a que se referem, sem numeração própria para o ofício.",
+                    "Em ordem cronológica, com numeração aleatória gerada pelo sistema.",
+                    "Em ordem de importância, definida pelo escrivão, com numeração renovável semestralmente."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 77, caput e § 1º, das NSCGJ.",
+                    transcription: "Art. 77. O classificador referido no inciso II do art. 75 destina-se ao arquivamento, em ordem CRONOLÓGICA, das cópias de ofícios [...]. § 1º Esse classificador será aberto com folha(s) para o registro de todos os ofícios, com numeração sequencial e renovável ANUALMENTE [...].",
+                    page: "71"
+                }
+            },
+            // Questão 61
+            {
+                question: "61. O ofício de justiça possui um classificador para cópias de ofícios expedidos e outro para ofícios recebidos. Qual o prazo de conservação para os documentos arquivados nesses classificadores e a partir de quando esse prazo é contado?",
+                options: [
+                    "2 anos, a partir da data de expedição ou recebimento.",
+                    "1 ano, a partir da data de expedição ou do recebimento pelo ofício de justiça.",
+                    "5 anos, a partir do arquivamento do processo a que se referem.",
+                    "1 ano, a partir do encerramento do ano civil.",
+                    "3 anos, a partir da data do último andamento no processo correspondente.",
+                    "Devem ser conservados permanentemente, não podendo ser inutilizados."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 78 das NSCGJ.",
+                    transcription: "Art. 78. Os OFÍCIOS e mensagens eletrônicas EXPEDIDOS e RECEBIDOS, mencionados nos incisos II, III e VI do art. 75, SERÃO CONSERVADAS pelo prazo de 1 ANO, a partir da data de expedição ou do recebimento PELO OFÍCIO DE JUSTIÇA.",
+                    page: "72"
+                }
+            },
+            // Questão 62
+            {
+                question: "62. Ao lavrar um termo nos autos de um processo, o escrevente utilizou numerais para indicar valores e prazos. De acordo com o Art. 80, como os numerais devem ser expressos na escrituração?",
+                options: [
+                    "Apenas em algarismos, para maior clareza e objetividade.",
+                    "Apenas por extenso, para evitar fraudes e rasuras.",
+                    "Em algarismos e por extenso.",
+                    "Preferencialmente em algarismos, sendo a forma por extenso facultativa.",
+                    "Em algarismos romanos, conforme a tradição jurídica.",
+                    "A forma de expressão é livre, a critério do servidor que lavra o ato."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 80, III, das NSCGJ.",
+                    transcription: "III - Os numerais serão expressos em algarismos E por extenso;",
+                    page: "75"
+                }
+            },
+            // Questão 63
+            {
+                question: "63. Durante a escrituração de um ato, o servidor cometeu um erro de digitação. Ele sabe que certas práticas de correção são vedadas. Qual das seguintes práticas é estritamente vedada pelo Art. 82 das Normas?",
+                options: [
+                    "Fazer uma ressalva ao final do texto, antes da assinatura.",
+                    "Lançar a anotação \"sem efeito\", datada e assinada.",
+                    "Utilizar um traço simples sobre a palavra errada e escrever a correta ao lado.",
+                    "Utilizar corretivo líquido ou em fita.",
+                    "Deixar o erro e certificar a sua existência em folha subsequente.",
+                    "Fazer uma entrelinha para inserir a palavra omitida, ressalvando-a ao final."
+                ],
+                answer: {
+                    letter: "D",
+                    article: "Art. 82, I, das NSCGJ.",
+                    transcription: "I - A utilização de borracha ou raspagem por outro meio mecânico, bem como a uso de corretivo, detergente ou outro meio químico de correção;",
+                    page: "77"
+                }
+            },
+            // Questão 64
+            {
+                question: "64. O juiz da vara está em viagem e, para não atrasar o serviço, deixou com o escrivão alguns alvarás de levantamento judicial assinados em branco, para que fossem preenchidos conforme a necessidade. Essa prática é permitida pelas Normas de Escrituração?",
+                options: [
+                    "Sim, é uma prática permitida para garantir a celeridade processual, sob a responsabilidade do escrivão.",
+                    "É permitida apenas para alvarás de pequeno valor, até o limite de 10 salários mínimos.",
+                    "Não, é vedada a assinatura de atos ou termos em branco, total ou parcialmente.",
+                    "É permitida, desde que o juiz emita uma portaria autorizando o escrivão a preencher os atos.",
+                    "A prática é evitada, mas não vedada, podendo ser utilizada em casos de urgência justificada.",
+                    "É permitida apenas para despachos de mero expediente, mas não para alvarás."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 82, II, das NSCGJ.",
+                    transcription: "II - A assinatura de atos ou termos em branco, total ou parcialmente;",
+                    page: "77"
+                }
+            },
+            // Questão 65
+            {
+                question: "65. Um ofício expedido pela vara foi dirigido ao Comandante Geral da Polícia Militar do Estado. Em outro ato, o juiz determinou o desconto de pensão alimentícia em folha de pagamento de um trabalhador. Quem deve assinar obrigatoriamente esses dois documentos?",
+                options: [
+                    "O escrivão pode assinar ambos, declarando que o faz por ordem do juiz.",
+                    "O primeiro deve ser assinado pelo juiz, por ser dirigido a uma autoridade; o segundo pode ser assinado pelo escrivão.",
+                    "Ambos devem ser assinados obrigatoriamente pelo juiz.",
+                    "O primeiro pode ser assinado pelo escrivão; o segundo deve ser assinado pelo juiz, por envolver determinação de desconto.",
+                    "Ambos podem ser assinados pelo chefe de seção, por se tratarem de ofícios de comunicação.",
+                    "O primeiro deve ser assinado pelo Diretor do Fórum, e o segundo, pelo juiz da causa."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 85, § 1º, II e III, das NSCGJ.",
+                    transcription: "§ 1º A SUBSCRIÇÃO DO JUIZ É OBRIGATÓRIA QUANDO: [...] II - Houver determinação de desconto de pensão alimentícia; III - Os documentos ou papéis forem dirigidos a autoridades [...].",
+                    page: "82"
+                }
+            },
+            // Questão 66
+            {
+                question: "66. O ofício de justiça precisa expedir uma carta postal de citação. O documento foi gerado pelo sistema e contém o nome e o cargo do funcionário emitente. Não há determinação do juiz em sentido contrário, e a hipótese não exige a assinatura obrigatória do magistrado. A assinatura do escrivão ou do escrevente no documento é necessária?",
+                options: [
+                    "Sim, toda carta postal deve ser assinada pelo escrivão.",
+                    "A emissão de cartas postais, nessas condições, independerá da assinatura do escrivão ou escreventes.",
+                    "Sim, mas a assinatura pode ser digitalizada e inserida no documento.",
+                    "Apenas o juiz pode assinar cartas postais de citação.",
+                    "A assinatura é dispensada, mas o documento deve conter o carimbo de \"confere com o original\".",
+                    "A assinatura do funcionário é necessária, mas a do escrivão pode ser suprida pela do chefe de seção."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 85, § 2º, das NSCGJ.",
+                    transcription: "§ 2º A EMISSÃO DE CARTAS POSTAIS, [...] INDEPENDERÃO da ASSINATURA do escrivão ou escreventes, DESDE QUE do documento conste o nome e o cargo do funcionário emitente, inexista determinação do juiz em sentido contrário, a hipótese não se enquadre nas disposições contidas no § 1º deste artigo [...].",
+                    page: "83"
+                }
+            },
+            // Questão 67
+            {
+                question: "67. Ao lavrar um termo de audiência, o escrevente deixou um grande espaço em branco entre o final do texto e as assinaturas. De acordo com as regras de escrituração, como se deve proceder com esse espaço?",
+                options: [
+                    "O espaço deve ser mantido em branco para eventuais aditamentos.",
+                    "O espaço deve ser carimbado com a expressão \"EM BRANCO\".",
+                    "O espaço deve ser inutilizado, por exemplo, com um traço diagonal.",
+                    "O espaço deve ser preenchido com os nomes de todos os presentes na audiência, repetidamente.",
+                    "A folha deve ser descartada e o termo refeito em uma nova folha, sem espaços.",
+                    "O espaço não requer nenhuma providência, pois a validade do ato é garantida pelas assinaturas."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 80, IV, das NSCGJ.",
+                    transcription: "IV - Os espaços em branco e não aproveitados, nos livros e autos de processo, serão INUTILIZADOS;",
+                    page: "75"
+                }
+            },
+            // Questão 68
+            {
+                question: "68. O escrivão, Sr. Valdir, precisa certificar a autenticidade da firma do juiz em um alvará de soltura. O ofício de justiça onde ele trabalha não possui sistema de assinatura por certificação digital. O que a certidão de autenticidade do escrivão deve indicar?",
+                options: [
+                    "Apenas que a assinatura confere com a registrada em cartório.",
+                    "O nome do juiz, seu cargo e o exercício no juízo.",
+                    "O nome do juiz e o tempo de serviço na magistratura.",
+                    "Apenas o cargo do juiz e a data da assinatura.",
+                    "O nome completo do juiz e o número de sua matrícula no tribunal.",
+                    "A certificação de autenticidade da firma do juiz pelo escrivão foi abolida, sendo de responsabilidade do próprio magistrado."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 84, § 1º, das NSCGJ.",
+                    transcription: "§ 1º O ESCRIVÃO certificará a autenticidade da firma do juiz que subscreveu o documento, indicando-lhe o nome, o cargo e o exercício no juízo, nas seguintes HIPÓTESES: [...]",
+                    page: "81"
+                }
+            },
+            // Questão 69
+            {
+                question: "69. Um advogado, em sua petição, utilizou a sigla \"CPC\" para se referir ao Código de Processo Civil e \"TJSP\" para o Tribunal de Justiça de São Paulo. O uso dessas siglas é permitido na escrituração e nos documentos processuais?",
+                options: [
+                    "Não, é vedado o uso de qualquer tipo de sigla, devendo-se escrever sempre por extenso.",
+                    "Sim, é permitida a utilização de abreviaturas e siglas consagradas ou adotadas por órgãos oficiais.",
+                    "Apenas siglas previstas no Vocabulário Ortográfico da Língua Portuguesa são permitidas, o que não é o caso de \"TJSP\".",
+                    "O uso é permitido, mas o advogado deve, na primeira menção, indicar o significado por extenso.",
+                    "É vedado, e o juiz deve determinar o desentranhamento da petição por irregularidade formal.",
+                    "É permitido apenas em cotas marginais, mas não no corpo do texto principal da petição."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 82, III, das NSCGJ.",
+                    transcription: "III - A utilização de abreviaturas, abreviações, acrônimos, siglas ou símbolos, EXCETUANDO-SE [...] as adotadas por órgãos oficiais [...];",
+                    page: "77"
+                }
+            },
+            // Questão 70
+            {
+                question: "70. No ofício de justiça, a escrituração dos atos deve ser feita preferencialmente por meio eletrônico. Qual a regra para a cor da tinta a ser utilizada, caso a escrituração seja manual, e qual sua característica?",
+                options: [
+                    "Tinta preta, apenas, podendo ser de qualquer tipo.",
+                    "Tinta azul ou preta, desde que seja indelével.",
+                    "Qualquer cor de tinta é permitida, exceto vermelho.",
+                    "Tinta azul, apenas, e deve ser indelével.",
+                    "A cor é livre, mas deve ser a mesma em todo o documento para manter a uniformidade.",
+                    "Tinta preta para atos do juiz e azul para atos dos servidores, ambas indeléveis."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 80, II, das NSCGJ.",
+                    transcription: "II - A escrituração será SEMPRE feita em vernáculo, PREFERENCIALMENTE por meio eletrônico, com tinta preta ou azul, indelével;",
+                    page: "75"
+                }
+            },
+            // Questão 71
+            {
+                question: "71. O juiz proferiu uma decisão relativa a embargos de declaração, modificando parte da sentença anteriormente registrada. Como essa nova decisão deve ser registrada, conforme o Art. 72?",
+                options: [
+                    "Será registrada como uma nova sentença, em um novo número no Livro Registro de Sentenças.",
+                    "Será averbada ao registro da sentença embargada, com utilização do sistema informatizado.",
+                    "Não será registrada, apenas juntada aos autos, valendo a certidão de publicação como registro.",
+                    "Será registrada no Livro de Decisões Interlocutórias, e não no de sentenças.",
+                    "Será transcrita no verso da folha onde a sentença original foi registrada.",
+                    "Será registrada em livro próprio para decisões em embargos, que é de uso facultativo."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 72, § 2º, das NSCGJ.",
+                    transcription: "§ 2º A decisão relativa a embargos de declaração [...] SERÃO AVERBADAS AO REGISTRO da sentença embargada [...], COM utilização do SISTEMA INFORMATIZADO.",
+                    page: "67"
+                }
+            },
+            // Questão 72
+            {
+                question: "72. O classificador para \"petições e documentos desentranhados\" teve sua finalidade ampliada por uma alteração normativa. Qual foi a nova categoria de documentos que passou a ser arquivada neste classificador?",
+                options: [
+                    "Petições iniciais indeferidas.",
+                    "Petições que não sejam passíveis de juntada aos autos.",
+                    "Procurações e substabelecimentos revogados.",
+                    "Guias de custas processuais já recolhidas.",
+                    "Ofícios recebidos de outros órgãos públicos.",
+                    "Contrafés de mandados cumpridos."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 75, VIII, das NSCGJ.",
+                    transcription: "VIII - Para petições e documentos desentranhados e para petições que NÃO SEJAM passíveis de juntada aos autos;",
+                    page: "71"
+                }
+            },
+            // Questão 73
+            {
+                question: "73. O Escrivão Judicial, Sr. Paulo, verificou que o Livro de Registro Geral de Feitos de sua unidade, que não é integrada ao sistema informatizado, não possui índice. Essa situação está de acordo com as Normas?",
+                options: [
+                    "Sim, o índice é facultativo para todos os livros.",
+                    "Não, o Livro de Registro Geral de Feitos deve ter índice.",
+                    "O índice só é obrigatório para o Livro de Registro de Sentenças.",
+                    "Sim, pois a ausência de sistema informatizado dispensa a necessidade de índice.",
+                    "Não, todos os livros obrigatórios e específicos devem possuir índice por assunto.",
+                    "O índice é obrigatório, mas pode ser substituído por uma folha de rosto com o resumo do conteúdo."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 64, IV, das NSCGJ.",
+                    transcription: "IV - Livro de Registro Geral de Feitos, COM ÍNDICE, SE NÃO ESTIVEREM integrados ao sistema informatizado oficial;",
+                    page: "57"
+                }
+            },
+            // Questão 74
+            {
+                question: "74. Um livro do ofício de justiça foi danificado por uma infiltração. O Escrivão comunicou o fato imediatamente ao Juiz Corregedor Permanente. Como e sob a supervisão de quem a restauração do livro será feita?",
+                options: [
+                    "A restauração será feita pelo Escrivão, sob sua própria supervisão, à vista dos elementos existentes.",
+                    "A restauração será feita pela Corregedoria Geral da Justiça, que enviará uma equipe técnica.",
+                    "A restauração será feita desde logo, sob a supervisão do juiz e à vista dos elementos existentes.",
+                    "O livro não pode ser restaurado; deve-se lavrar um termo de encerramento e iniciar um novo.",
+                    "A restauração será feita por uma empresa terceirizada, contratada pelo Tribunal de Justiça.",
+                    "A restauração será supervisionada pelo Diretor do Fórum, com base em cópias de segurança, se houver."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 74, § 1º, das NSCGJ.",
+                    transcription: "§ 1º O desaparecimento e a danificação de qualquer livro serão comunicados IMEDIATAMENTE ao Juiz Corregedor Permanente. A sua restauração será feita desde logo, sob a supervisão do juiz E à vista dos elementos existentes.",
+                    page: "70"
+                }
+            },
+            // Questão 75
+            {
+                question: "75. O juiz proferiu uma sentença penal condenatória. A parte credora (vítima) pretende liquidar essa sentença para cobrar os danos civis. Como a decisão que liquidar essa sentença penal condenatória será registrada?",
+                options: [
+                    "Será averbada ao registro da sentença penal, pois é um ato acessório.",
+                    "Será registrada no Livro de Registro de Sentença, porquanto impossível a averbação.",
+                    "Não será registrada, pois a liquidação de sentença penal não é considerada uma sentença cível.",
+                    "Será registrada em um livro específico para execuções cíveis de sentenças penais.",
+                    "Será apenas cadastrada no sistema informatizado, dispensando-se o registro em livro.",
+                    "Será registrada no mesmo livro da sentença penal, mas em uma seção separada."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 72, § 3º, das NSCGJ.",
+                    transcription: "§ 3º A decisão que liquidar outros títulos executivos judiciais (por exemplo, a sentença penal condenatória) será registrada NO LIVRO DE REGISTRO DE SENTENÇA, porquanto impossível, neste caso, a averbação.",
+                    page: "67"
+                }
+            },
+            // Questão 76
+            {
+                question: "76. O ofício de justiça recebeu uma petição inicial do distribuidor às 14:00 de uma segunda-feira. Qual o prazo máximo para que a autuação seja providenciada e o que é dispensado nesse ato?",
+                options: [
+                    "48 horas; é dispensada a afixação de etiqueta na capa.",
+                    "24 horas; é dispensada a lavratura de certidão, no interior dos autos, da autuação e do registro.",
+                    "72 horas; é dispensado o cadastro imediato no sistema informatizado.",
+                    "24 horas; é dispensada a comunicação ao distribuidor sobre a autuação.",
+                    "No mesmo dia; é dispensada a numeração das folhas da petição inicial.",
+                    "5 dias; é dispensada a conferência dos documentos que acompanham a inicial."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 87, caput e parágrafo único, das NSCGJ.",
+                    transcription: "Art. 87. Ao receber a petição inicial ou a denúncia, o ofício de justiça providenciará, em 24 HORAS, a autuação [...]. Parágrafo único. É DISPENSADA a lavratura DE CERTIDÃO, no interior dos autos, da autuação e do registro do processo.",
+                    page: "86"
+                }
+            },
+            // Questão 77
+            {
+                question: "77. Um processo atingiu 198 folhas. O próximo documento a ser juntado é uma contestação com 15 folhas e diversos documentos anexos, totalizando 40 páginas. Como o ofício de justiça deve proceder em relação ao volume dos autos?",
+                options: [
+                    "Deve juntar todas as 40 páginas, encerrando o volume com 238 folhas, pois a peça processual não pode ser dividida.",
+                    "Deve juntar apenas as duas primeiras folhas, encerrando o volume com 200 folhas, e abrir um novo volume com o restante da petição.",
+                    "Não pode exceder 200 folhas em nenhuma hipótese; o advogado deve ser intimado a reapresentar a petição em partes menores.",
+                    "Pode encerrar o volume com 198 folhas e iniciar um novo com a contestação, mesmo com menos de 200 folhas no primeiro.",
+                    "Deve juntar a contestação e seus anexos, encerrando o volume com mais de 200 folhas, pois a manutenção da peça com seus documentos é uma exceção à regra.",
+                    "Deve solicitar autorização ao Juiz Corregedor Permanente para exceder o limite de 200 folhas."
+                ],
+                answer: {
+                    letter: "E",
+                    article: "Art. 89 das NSCGJ.",
+                    transcription: "Art. 89. Os autos de processos NÃO EXCEDERÃO de 200 FOLHAS em cada volume, SALVO [...] para manter peça processual com seus documentos anexos, podendo, nestes casos, ser encerrado com mais ou menos folhas.",
+                    page: "87"
+                }
+            },
+            // Questão 78
+            {
+                question: "78. Ao numerar as folhas de um processo, o escrevente percebeu que, por engano, numerou duas folhas seguidas com o número \"150\". Como ele deve corrigir esse erro, de acordo com o Art. 91 das Normas?",
+                options: [
+                    "Deve riscar o segundo número \"150\" e renumerar todas as folhas subsequentes.",
+                    "Deve utilizar corretivo no segundo número \"150\" e escrever \"151\".",
+                    "Deve acrescentar uma letra do alfabeto na segunda folha (150-a), certificando a ocorrência.",
+                    "Deve arrancar a segunda folha \"150\" e substituí-la por uma nova, numerada corretamente.",
+                    "Deve lançar a anotação \"sem efeito\" sobre o segundo número \"150\" e certificar o ocorrido.",
+                    "Deve manter a numeração duplicada e apenas certificar o erro ao final do volume."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 91, § 2º, das NSCGJ.",
+                    transcription: "§ 2º Na hipótese de numeração REPETIDA, acrescentar-se-á apenas uma letra do alfabeto, em sequência (188-a, 188-b, 188-c etc.), certificando-se.",
+                    page: "89"
+                }
+            },
+            // Questão 79
+            {
+                question: "79. O advogado Dr. Pereira apresentou diretamente no balcão do ofício de justiça uma petição de requerimento de juntada de substabelecimento. O escrevente, sabendo da regra geral que veda o recebimento de petições que não venham do protocolo, ficou em dúvida. Como ele deve proceder?",
+                options: [
+                    "Deve recusar o recebimento e orientar o advogado a protocolar no setor competente.",
+                    "Pode receber e juntar a petição, pois este é um dos casos de exceção à regra, devendo o termo de juntada mencionar esta circunstância.",
+                    "Pode receber a petição, mas não pode juntá-la sem prévia autorização por escrito do juiz do feito.",
+                    "Deve receber a petição e encaminhá-la ao setor de protocolo para a devida regularização.",
+                    "Pode receber a petição, mas o advogado deve assinar um termo de responsabilidade pela ausência de protocolo.",
+                    "Deve receber a petição e juntá-la, mas o ato só terá validade após o recolhimento de uma taxa de regularização."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 92, I, das NSCGJ.",
+                    transcription: "É VEDADO aos ofícios de justiça receber e juntar petições que não tenham sido encaminhadas pelo setor de protocolo, SALVO: I- Quanto às petições de requerimento de juntada de procuração ou de substabelecimento apresentadas pelo interessado diretamente ao ofício de justiça, caso em que o termo de juntada mencionará esta circunstância;",
+                    page: "90"
+                }
+            },
+            // Questão 80
+            {
+                question: "80. O escrivão recebeu, na mesma oportunidade, três petições e dois ofícios para serem juntados a um mesmo processo. Como ele deve formalizar a juntada desses cinco documentos?",
+                options: [
+                    "Deve lavrar um termo de juntada para cada petição e um para cada ofício, totalizando cinco termos.",
+                    "Deve lavrar um único termo de juntada, com a relação de todas as peças que estão sendo encartadas aos autos.",
+                    "Deve lançar o termo de juntada no verso da última petição, relacionando todos os documentos.",
+                    "Não é necessário lavrar termo de juntada para ofícios, apenas para as petições.",
+                    "Deve juntar os documentos e apenas certificar a data do recebimento, sem a necessidade de um termo formal.",
+                    "Deve lavrar um termo para as petições e outro para os ofícios, separando por tipo de documento."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 93, § 1º, das NSCGJ.",
+                    transcription: "§ 1º Para a juntada, na mesma oportunidade, de duas ou mais petições ou documentos, será confeccionado um ÚNICO termo de juntada com a relação das peças.",
+                    page: "91"
+                }
+            },
+            // Questão 81
+            {
+                question: "81. Um processo está aguardando a resposta de um ofício enviado à Receita Federal. Já se passaram 40 dias sem qualquer resposta. Qual é o procedimento que o ofício de justiça deve adotar, conforme o Art. 99 das Normas?",
+                options: [
+                    "Deve aguardar por mais 20 dias e, se não houver resposta, arquivar o processo provisoriamente.",
+                    "Deve imediatamente fazer conclusão dos autos ao juiz para que ele decida como proceder.",
+                    "Deve reiterar a diligência uma única vez e, em caso de não atendimento, abrir conclusão ao juiz para as providências cabíveis.",
+                    "Deve intimar a parte autora para que ela mesma cobre a resposta da Receita Federal, sob pena de extinção.",
+                    "Deve expedir ofícios de reiteração mensalmente, até que a resposta seja enviada.",
+                    "Deve certificar o decurso do prazo e aguardar a manifestação espontânea da parte interessada."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 99, caput e parágrafo único, das NSCGJ.",
+                    transcription: "Art. 99. NENHUM processo [...] ficará sem andamento por mais de 30 DIAS, no aguardo de diligências [...]. Parágrafo único. Decorrido o prazo de 30 DIAS, o ofício de justiça reiterará a diligência uma ÚNICA vez e, em caso de não atendimento, será aberta conclusão ao juiz, para as providências cabíveis.",
+                    page: "96"
+                }
+            },
+            // Questão 82
+            {
+                question: "82. O ofício de justiça recebeu, em um mesmo dia, os seguintes trabalhos: (I) uma petição inicial para autuação; (II) autos devolvidos pelo juiz com despacho para cumprimento; e (III) autos para fazer conclusão para sentença. Quais são os prazos para a execução de cada um desses atos, respectivamente?",
+                options: [
+                    "5 dias, 24 horas e 1 dia.",
+                    "24 horas, 5 dias e 1 dia.",
+                    "1 dia, 5 dias e 24 horas.",
+                    "24 horas, 1 dia e 5 dias.",
+                    "5 dias, 1 dia e 24 horas.",
+                    "48 horas, 5 dias e 2 dias."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 87 e 97 das NSCGJ.",
+                    transcription: "Art. 87. Ao receber a petição inicial ou a denúncia, o ofício de justiça providenciará, em 24 HORAS, a autuação [...]. Art. 97. DEVERÁ ser feita conclusão dos autos no prazo de 1 DIA e executados os atos processuais no prazo de 5 DIAS.",
+                    page: "86 e 95"
+                }
+            },
+            // Questão 83
+            {
+                question: "83. O juiz da vara estabeleceu uma regra interna de que só receberia, por dia, 10 processos para conclusão, a fim de gerenciar melhor seu trabalho. Essa prática está de acordo com as Normas da Corregedoria?",
+                options: [
+                    "Sim, o juiz tem autonomia para definir a quantidade de processos que recebe diariamente.",
+                    "Não, a conclusão dos autos ao juiz será efetuada diariamente, sem limitação de número.",
+                    "A prática é permitida, desde que seja formalizada por meio de uma ordem de serviço.",
+                    "Não, o limite mínimo é de 20 processos por dia, salvo em varas com baixo movimento.",
+                    "Sim, desde que a regra seja acordada com o Escrivão Judicial e comunicada à Corregedoria.",
+                    "A limitação é permitida, mas apenas para conclusões para despacho, não para sentença."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 98, § 5º, das NSCGJ.",
+                    transcription: "§ 5º A conclusão dos autos ao juiz será efetuada DIARIAMENTE, SEM LIMITAÇÃO de número.",
+                    page: "96"
+                }
+            },
+            // Questão 84
+            {
+                question: "84. Um advogado solicitou, em 2 de agosto (terça-feira), uma certidão de inteiro teor de um processo que se encontrava no Arquivo Geral. O processo foi recebido pelo ofício de justiça no dia 8 de agosto (segunda-feira). Qual o prazo final para a expedição da certidão?",
+                options: [
+                    "9 de agosto (terça-feira).",
+                    "12 de agosto (sexta-feira).",
+                    "15 de agosto (segunda-feira).",
+                    "10 de agosto (quarta-feira).",
+                    "O prazo é de 10 dias a contar do recebimento do feito, terminando em 18 de agosto.",
+                    "O prazo é de 3 dias a contar da solicitação, terminando em 5 de agosto."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 104, § 2º e § 4º, das NSCGJ.",
+                    transcription: "§ 2º As certidões serão expedidas no prazo de 5 DIAS, contados da data do recebimento do respectivo pedido [...]. § 4º Se houver necessidade de requisição de autos do Arquivo Geral, os prazos deste artigo contar-se-ão do RECEBIMENTO DO FEITO pelo ofício de justiça.",
+                    page: "97-98"
+                }
+            },
+            // Questão 85
+            {
+                question: "85. O ofício de justiça da 1ª Vara Cível de Santos precisa de uma certidão de objeto e pé de um processo que tramita na 2ª Vara Cível de Guarujá. O pedido foi feito via e-mail institucional na segunda-feira, dia 5 de setembro. Qual o prazo máximo para que a vara de Guarujá atenda à solicitação?",
+                options: [
+                    "5 dias corridos, terminando no sábado, dia 10 de setembro.",
+                    "3 dias úteis, terminando na quinta-feira, dia 8 de setembro.",
+                    "5 dias úteis, terminando na segunda-feira, dia 12 de setembro.",
+                    "10 dias corridos, terminando na quinta-feira, dia 15 de setembro.",
+                    "24 horas, por se tratar de comunicação entre ofícios de justiça.",
+                    "O prazo é o mesmo de uma certidão comum, 5 dias corridos, prorrogando-se para a segunda-feira, dia 12 de setembro."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 104, § 3º, das NSCGJ.",
+                    transcription: "§ 3º Serão atendidos em 5 DIAS ÚTEIS os pedidos de certidões de OBJETO E PÉ formulados pelo correio eletrônico (e-mail) institucional de um ofício de justiça para outro. [...]",
+                    page: "97"
+                }
+            },
+            // Questão 86
+            {
+                question: "86. Um credor, Sr. Antônio, possui uma decisão judicial transitada em julgado que reconhece uma obrigação de pagar quantia certa. O devedor foi intimado e não pagou voluntariamente no prazo legal. Sr. Antônio agora deseja protestar a decisão. Ele solicita ao ofício de justiça a certidão para fins de protesto. Qual o prazo para a expedição desta certidão e quem é o responsável por levar a certidão a protesto?",
+                options: [
+                    "5 dias; o próprio ofício de justiça.",
+                    "3 dias; o credor.",
+                    "10 dias; o tabelião de protesto, que retira a certidão no fórum.",
+                    "3 dias; o ofício de justiça.",
+                    "5 dias; o credor.",
+                    "48 horas; o devedor, que é intimado a fazê-lo."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 104-A, § 1º e § 3º, das NSCGJ.",
+                    transcription: "§ 1º As certidões serão expedidas no prazo de 3 DIAS, contados da data do recebimento do respectivo pedido [...]. § 3º Em todos os casos, a certidão será levada a protesto sob a responsabilidade DO CREDOR.",
+                    page: "100"
+                }
+            },
+            // Questão 87
+            {
+                question: "87. Após ter a decisão judicial protestada, o devedor, Sr. Carlos, quitou integralmente a dívida e comprovou o pagamento nos autos. Ele agora requer o cancelamento do protesto. Qual o procedimento a ser adotado pelo juiz e qual o prazo?",
+                options: [
+                    "O juiz determinará o cancelamento por despacho nos autos, que o devedor levará ao cartório, sem prazo definido.",
+                    "O juiz, mediante ofício a ser expedido ao cartório no prazo de 3 dias, determinará o cancelamento do protesto.",
+                    "O juiz expedirá um alvará de cancelamento no prazo de 5 dias.",
+                    "O cancelamento é automático após a comprovação do pagamento, não necessitando de determinação judicial.",
+                    "O juiz intimará o credor para que ele, no prazo de 10 dias, providencie o cancelamento do protesto.",
+                    "O juiz expedirá uma certidão de quitação no prazo de 3 dias, que o devedor usará para o cancelamento."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 104-A, § 4º, das NSCGJ.",
+                    transcription: "§ 4º A REQUERIMENTO do EXECUTADO, o protesto será cancelado por determinação do JUIZ, mediante OFÍCIO a ser expedido ao cartório, no prazo de 3 DIAS, contado da data de protocolo do requerimento, DESDE QUE comprovada a satisfação integral da obrigação.",
+                    page: "100"
+                }
+            },
+            // Questão 88
+            {
+                question: "88. Uma advogada solicita uma certidão de um processo que corre em segredo de justiça. Ela não é procuradora constituída nos autos. Qual é o requisito para que a certidão seja expedida?",
+                options: [
+                    "A certidão pode ser expedida normalmente, pois o segredo de justiça não se aplica a advogados.",
+                    "A expedição dependerá de despacho do Juiz Corregedor Permanente.",
+                    "A expedição dependerá de despacho do juiz competente do feito.",
+                    "A certidão não pode ser expedida em nenhuma hipótese para quem não é parte ou procurador.",
+                    "A advogada deve apresentar uma procuração com poderes especiais para obter a certidão.",
+                    "A expedição depende de autorização da Corregedoria Geral da Justiça."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 104, § 5º, das NSCGJ.",
+                    transcription: "§ 5º A expedição de certidão de processos que correm em SEGREDO DE JUSTIÇA DEPENDERÁ de despacho do JUIZ competente, EXCETO se requerida por parte ou procurador regularmente habilitado nos autos.",
+                    page: "98"
+                }
+            },
+            // Questão 89
+            {
+                question: "89. O escrevente-chefe, Sr. Jonas, está orientando um novo servidor sobre a ordem cronológica dos trabalhos. Ele explica que tanto o juiz quanto o escrivão devem atender, preferencialmente, a uma ordem cronológica. Quais são essas ordens, respectivamente?",
+                options: [
+                    "Juiz: ordem de conclusão para proferir sentença ou acórdão. Escrivão: ordem de recebimento para publicação e efetivação dos pronunciamentos judiciais.",
+                    "Juiz: ordem de distribuição para proferir despachos. Escrivão: ordem de conclusão para dar andamento.",
+                    "Juiz: ordem de antiguidade do processo para sentenciar. Escrivão: ordem de urgência definida pela parte.",
+                    "Juiz: ordem de recebimento para publicação. Escrivão: ordem de conclusão para proferir sentença.",
+                    "Ambos devem seguir a ordem cronológica de distribuição do processo para todos os atos.",
+                    "Juiz: ordem de complexidade da causa. Escrivão: ordem de chegada das petições ao cartório."
+                ],
+                answer: {
+                    letter: "A",
+                    article: "Art. 97, § 1º e § 2º, das NSCGJ.",
+                    transcription: "§ 1º Os JUÍZES atenderão, PREFERENCIALMENTE, à ordem CRONOLÓGICA de conclusão para proferir sentença ou acórdão. § 2º O ESCRIVÃO atenderá, PREFERENCIALMENTE, a ordem CRONOLÓGICA de recebimento para publicação e efetivação dos pronunciamentos judiciais.",
+                    page: "95"
+                }
+            },
+            // Questão 90
+            {
+                question: "90. Um processo foi entregue com termo de vista a um promotor de justiça. Qual é a formalidade prévia indispensável para essa entrega, segundo o Art. 98, § 2º?",
+                options: [
+                    "A prévia autorização do juiz da causa, por escrito.",
+                    "A prévia assinatura do promotor no livro de carga ou no relatório de carga eletrônica.",
+                    "A lavratura de uma certidão nos autos, assinada pelo escrivão e pelo promotor.",
+                    "A comunicação prévia à Procuradoria-Geral de Justiça.",
+                    "O recolhimento de uma taxa de carga, se o processo não estiver em meio eletrônico.",
+                    "Apenas o lançamento do andamento no sistema informatizado, sendo a assinatura dispensável."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 98, § 2º, das NSCGJ.",
+                    transcription: "§ 2º NENHUM processo será entregue com termo de vista, a promotor de justiça ou advogado, sem prévia assinatura no relatório de carga eletrônica, e correspondente andamento no sistema informatizado, ou no livro PROTOCOLO.",
+                    page: "96"
+                }
+            },
+            // Questão 91
+            {
+                question: "91. O juiz da vara se recusou a assinar o assentamento da carga de um processo que lhe foi concluso. Qual a providência que o servidor do ofício de justiça deve tomar?",
+                options: [
+                    "Deve devolver o processo à prateleira, sem fazer a conclusão.",
+                    "Deve comunicar o fato imediatamente à Corregedoria Geral da Justiça.",
+                    "Deve consignar essa ocorrência no assentamento da carga.",
+                    "Deve solicitar que o escrivão judicial assine em nome do juiz.",
+                    "Deve aguardar 24 horas e tentar a assinatura novamente.",
+                    "Deve arquivar o processo provisoriamente até que o juiz decida assinar."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 98, § 4º, das NSCGJ.",
+                    transcription: "§ 4º Se o juiz se recusar a assinar, consignar-se-á essa ocorrência no assentamento da carga.",
+                    page: "96"
+                }
+            },
+            // Questão 92
+            {
+                question: "92. Um escrevente lançou, por engano, uma cota interlinear nos autos de um processo para corrigir uma informação. Ao perceber o erro, ele comunicou ao escrivão. Qual a providência a ser tomada ao constatar essa irregularidade?",
+                options: [
+                    "O escrevente deve riscar a cota e ressalvar o ato.",
+                    "A irregularidade deve ser comunicada imediatamente ao juiz.",
+                    "A folha deve ser substituída, certificando-se o ocorrido.",
+                    "A cota deve ser tornada \"sem efeito\" com carimbo e assinatura do escrivão.",
+                    "O processo deve ser encaminhado à Corregedoria Permanente para apuração.",
+                    "Nenhuma providência é necessária, pois cotas interlineares são consideradas erros materiais sem relevância."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 96 das NSCGJ.",
+                    transcription: "Art. 96. São VEDADOS o lançamento de cotas marginais ou interlineares nos autos, [...], incumbindo ao serventuário, ao constatar a irregularidade, comunicá-la IMEDIATAMENTE ao JUIZ.",
+                    page: "94"
+                }
+            },
+            // Questão 93
+            {
+                question: "93. Um processo foi antecedido por um inquérito policial. A denúncia, peça inaugural da ação penal, foi oferecida. Como deve ser feita a numeração das folhas da denúncia para que a numeração do inquérito seja aproveitada integralmente?",
+                options: [
+                    "A denúncia inicia uma nova numeração a partir da folha 1, e o inquérito é apensado.",
+                    "A numeração da denúncia continua a do inquérito, mas apondo-se o número da folha seguido da letra \"i\".",
+                    "O inquérito é renumerado, e a denúncia segue a nova numeração.",
+                    "A denúncia recebe numeração romana, para diferenciar do inquérito.",
+                    "A numeração do inquérito é descartada, e todo o conjunto é renumerado a partir da folha 1.",
+                    "A denúncia não é numerada, apenas o inquérito, e a contagem prossegue a partir da primeira folha dos autos processuais."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 90 das NSCGJ.",
+                    transcription: "Art. 90. Nos FEITOS ANTECEDIDOS POR PROCEDIMENTOS PREPARATÓRIOS, a peça inaugural [...] terá numeração PRÓPRIA, apondo-se o número da folha, seguido da letra \"i\" (1-i; 2-i; 3-i...), de tal forma que a numeração dos mencionados procedimentos preparatórios [...] seja SEMPRE aproveitada INTEGRALMENTE.",
+                    page: "88"
+                }
+            },
+            // Questão 94
+            {
+                question: "94. Um novo volume de um processo foi aberto. Como a existência desse novo volume deve ser indicada?",
+                options: [
+                    "Apenas com uma certidão de abertura no início do novo volume.",
+                    "A numeração ordinal indicativa do novo volume será destacada na sua respectiva autuação e anotada na autuação do 1º volume.",
+                    "Com uma tarja colorida diferente na capa de cada volume.",
+                    "A informação é lançada apenas no sistema informatizado, não havendo anotação nas capas.",
+                    "O número do volume é anotado no canto superior direito de cada folha do respectivo volume.",
+                    "A abertura de novo volume deve ser comunicada ao distribuidor para anotação no registro do feito."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 89, § 2º, das NSCGJ.",
+                    transcription: "§ 2º A NUMERAÇÃO ORDINAL indicativa de novos volumes será destacada nas respectivas autuações e anotada na autuação do 1º VOLUME.",
+                    page: "88"
+                }
+            },
+            // Questão 95
+            {
+                question: "95. O ofício de justiça emitiu um mandado de citação, que é um documento que passa a fazer imediatamente parte integrante dos autos. O servidor que o emitiu rubricou a cópia que foi para o processo. É necessário certificar a emissão do mandado nos autos e anotar no sistema?",
+                options: [
+                    "Sim, todos os atos, sem exceção, devem ser certificados nos autos e anotados no sistema.",
+                    "Dispensa-se a certificação e anotação, desde que a data constante do documento corresponda à de sua efetiva emissão.",
+                    "A certificação nos autos é dispensada, mas a anotação no sistema é sempre obrigatória.",
+                    "A anotação no sistema é dispensada, mas a certificação nos autos é obrigatória.",
+                    "A dispensa só ocorre para ofícios, não se aplicando a mandados.",
+                    "A dispensa depende de autorização do juiz em cada caso concreto."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 94, parágrafo único, das NSCGJ.",
+                    transcription: "Parágrafo único. DISPENSA-SE a certificação e anotação de que trata o caput com relação à emissão de documento que passe a fazer IMEDIATAMENTE parte integrante dos autos (ofícios expedidos, mandados etc.), por original ou por cópia, rubricado pelo emitente. A data constante do documento DEVERÁ corresponder à de sua efetiva emissão.",
+                    page: "92"
+                }
+            },
+            // Questão 96
+            {
+                question: "96. O escrivão precisa lançar um termo de juntada, mas a folha anterior está completamente preenchida. Ele cogita lançar o termo no verso da petição que está sendo juntada. Essa prática é permitida?",
+                options: [
+                    "Sim, é a prática recomendada para economizar papel.",
+                    "É vedado o lançamento de termos no verso de petições, devendo ser usada outra folha, com inutilização dos espaços em branco.",
+                    "É permitido, desde que o verso da petição esteja em branco.",
+                    "É permitido apenas para termos de juntada, mas não para outros termos processuais.",
+                    "É vedado, exceto se houver autorização expressa do juiz nos autos.",
+                    "Apenas o termo de publicação de atos no DJE pode ser lançado no verso, em qualquer situação."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 95 das NSCGJ.",
+                    transcription: "Art. 95. RESSALVADO o disposto no art. 140, é VEDADO o lançamento de termos NO VERSO de petições, documentos, guias etc., devendo ser usada, quando necessária, outra folha, com INUTILIZAÇÃO dos espaços em branco.",
+                    page: "93"
+                }
+            },
+            // Questão 97
+            {
+                question: "97. O ofício de justiça recebeu uma petição via fac-símile diretamente na vara. Qual a providência imediata que deve ser tomada em relação a este documento?",
+                options: [
+                    "Deve-se aguardar a chegada dos originais para qualquer providência.",
+                    "Deve ser imediatamente lançado número de protocolo no corpo do documento.",
+                    "Deve ser encaminhado ao setor de protocolo para que eles lancem o número.",
+                    "Deve ser juntado aos autos sem protocolo, certificando-se o recebimento via fac-símile.",
+                    "Deve ser digitalizado e inserido no processo eletrônico, descartando-se o papel do fac-símile.",
+                    "Deve-se contatar o advogado para que ele envie a petição por meio eletrônico, desconsiderando o fac-símile."
+                ],
+                answer: {
+                    letter: "B",
+                    article: "Art. 93, § 3º, das NSCGJ.",
+                    transcription: "§ 3º Recebidas petições via fac-símile ou por correio eletrônico (e-mail) diretamente no ofício de justiça ou na vara, SERÁ IMEDIATAMENTE lançado número de protocolo NO CORPO do documento [...].",
+                    page: "91"
+                }
+            },
+            // Questão 98
+            {
+                question: "98. Uma petição inicial veio acompanhada de uma maquete e de um HD externo contendo vídeos, objetos de inviável entranhamento aos autos. Quem é o responsável por esses objetos e qual o procedimento a ser adotado?",
+                options: [
+                    "O juiz, que os manterá em seu gabinete até o final da demanda.",
+                    "O perito judicial, que será nomeado para guardar os objetos.",
+                    "O escrivão, que deverá conferir, arrolar, quantificar, lavrar certidão e manter os objetos sob sua guarda e responsabilidade até o encerramento da demanda.",
+                    "A parte que os juntou, que permanecerá como fiel depositária dos objetos.",
+                    "A administração do fórum, que possui um depósito para objetos e bens apreendidos.",
+                    "Os objetos devem ser devolvidos à parte, que será intimada a apresentá-los em audiência."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 93, § 4º, das NSCGJ.",
+                    transcription: "§ 4º Recebida petição inicial ou intermediária acompanhada de OBJETOS DE INVIÁVEL ENTRANHAMENTO aos autos do processo, o ESCRIVÃO deverá conferir, arrolar e quantificá-los, lavrando certidão, sempre que possível na presença do interessado, mantendo-os sob SUA guarda e responsabilidade até encerramento da demanda.",
+                    page: "92"
+                }
+            },
+            // Questão 99
+            {
+                question: "99. Um ofício de justiça expediu uma carta precatória para outra comarca. Quais informações sobre o fórum remetente devem constar obrigatoriamente neste documento?",
+                options: [
+                    "Apenas a comarca e a vara.",
+                    "A comarca, a vara, o nome do juiz titular e o nome do escrivão.",
+                    "A comarca, a vara, o endereço completo do Fórum remetente (com CEP), telefone e o correio eletrônico institucional.",
+                    "Apenas o endereço completo do fórum e o telefone de contato.",
+                    "O nome da comarca, a vara e o e-mail institucional do gabinete do juiz.",
+                    "A comarca, a vara e o número do processo, sendo os demais dados de preenchimento facultativo."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 83, § 2º, das NSCGJ.",
+                    transcription: "§ 2º Nos OFÍCIOS E CARTAS PRECATÓRIAS EXPEDIDAS, constarão a comarca, a vara e o endereço completo do Fórum remetente, INCLUSIVE com o número do código de endereçamento postal (CEP), telefone e o correio eletrônico (e-mail) institucional.",
+                    page: "80"
+                }
+            },
+            // Questão 100
+            {
+                question: "100. Um instrumento de precatória foi lavrado e conferido por um escrevente e subscrito pelo juiz. Para permitir a rápida identificação dos responsáveis, o que o documento deve conter de forma legível?",
+                options: [
+                    "Apenas a assinatura e o cargo de quem subscreveu.",
+                    "O nome completo e a matrícula do servidor que lavrou o ato.",
+                    "O nome completo, o cargo ou função da autoridade judiciária e dos servidores que os lavrem, confiram e subscrevam.",
+                    "A rubrica de todos os envolvidos na expedição do documento.",
+                    "O nome completo do juiz e a matrícula do escrivão judicial.",
+                    "Apenas a assinatura digital do juiz, que já contém todos os dados de identificação necessários."
+                ],
+                answer: {
+                    letter: "C",
+                    article: "Art. 84 das NSCGJ.",
+                    transcription: "Art. 84. Os INSTRUMENTOS de ordens, requisições, precatórias, ofícios e autorizações judiciais, bem como dos demais atos e termos processuais [...], CONTERÃO, de forma legível, o nome completo, o cargo ou função da autoridade judiciária e dos servidores que os lavrem, confiram e subscrevam, a fim de se permitir a rápida identificação.",
+                    page: "80"
+                }
+            }
+        ];
+
+        const quizContainer = document.getElementById('quiz-container');
+        const checkAnswersBtn = document.getElementById('check-answers-btn');
+
+        function renderQuiz() {
+            let quizHTML = '';
+            const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+            quizData.forEach((q, index) => {
+                quizHTML += `
+                    <div class="question-container" id="q-container-${index}">
+                        <p class="font-semibold text-lg text-slate-700">${q.question}</p>
+                        <div class="options-container mt-4" data-question-index="${index}">
+                `;
+                q.options.forEach((option, optionIndex) => {
+                    quizHTML += `
+                        <div class="option" data-option-index="${optionIndex}">
+                            <span class="option-letter">${letters[optionIndex]}</span>
+                            <span>${option}</span>
+                        </div>
+                    `;
+                });
+                quizHTML += `
+                        </div>
+                        <div class="answer-details" id="answer-${index}">
+                            <p class="font-bold text-green-700">Resposta Correta: ${q.answer.letter}</p>
+                            <p class="mt-2"><strong class="text-slate-600">Artigo de Lei:</strong> ${q.answer.article}</p>
+                            <blockquote class="mt-2 p-3 bg-slate-100 border-l-4 border-slate-300 text-sm text-slate-600">
+                                ${q.answer.transcription}
+                            </blockquote>
+                            <p class="mt-2 text-sm text-slate-500">Página no PDF: ${q.answer.page}</p>
+                        </div>
+                    </div>
+                `;
+            });
+            quizContainer.innerHTML = quizHTML;
+        }
+
+        function handleOptionClick(event) {
+            const selectedOption = event.target.closest('.option');
+            if (!selectedOption) return;
+
+            const optionsContainer = selectedOption.parentElement;
+            // Remove 'selected' from all options in the same question
+            optionsContainer.querySelectorAll('.option').forEach(opt => opt.classList.remove('selected'));
+            // Add 'selected' to the clicked option
+            selectedOption.classList.add('selected');
+        }
+
+        function checkAnswers() {
+            quizData.forEach((q, index) => {
+                const container = document.getElementById(`q-container-${index}`);
+                const options = container.querySelectorAll('.option');
+                const selectedOptionEl = container.querySelector('.option.selected');
+                const correctAnswerIndex = ['A', 'B', 'C', 'D', 'E', 'F'].indexOf(q.answer.letter);
+
+                options.forEach((opt, optIndex) => {
+                    opt.classList.remove('selected'); // Clear selection highlight
+                    if (optIndex === correctAnswerIndex) {
+                        opt.classList.add('correct');
+                    }
+                });
+
+                if (selectedOptionEl) {
+                    const selectedAnswerIndex = parseInt(selectedOptionEl.dataset.optionIndex);
+                    if (selectedAnswerIndex !== correctAnswerIndex) {
+                        selectedOptionEl.classList.add('incorrect');
+                    }
+                }
+                
+                // Show answer details
+                const answerDetails = document.getElementById(`answer-${index}`);
+                answerDetails.classList.add('visible');
+            });
+            checkAnswersBtn.textContent = 'Gabarito Exibido';
+            checkAnswersBtn.disabled = true;
+            checkAnswersBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderQuiz();
+            quizContainer.addEventListener('click', handleOptionClick);
+            checkAnswersBtn.addEventListener('click', checkAnswers);
+        });
+    </script>
+</body>
+</html>
